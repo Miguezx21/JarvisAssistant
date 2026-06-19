@@ -1,0 +1,21 @@
+[MASTER]
+# Permite que Pylint importe PyQt6 como extension C para resolver los nombres reales.
+extension-pkg-allow-list=PyQt6
+
+[FORMAT]
+max-line-length=120
+
+[MESSAGES CONTROL]
+disable=
+    C0114,  # missing-module-docstring
+    C0115,  # missing-class-docstring
+    C0116,  # missing-function-docstring
+    C0103,  # invalid-name  (Qt exige camelCase en mousePressEvent, paintEvent, etc.)
+    R0902,  # too-many-instance-attributes
+    R0914,  # too-many-locals
+    R0912,  # too-many-branches
+    R0201,  # no-self-use
+    W0613,  # unused-argument (event en override de Qt)
+
+[DESIGN]
+max-line-length=120

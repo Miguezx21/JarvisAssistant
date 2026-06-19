@@ -1,0 +1,37 @@
+# ============================================================
+# JARVIS AI Assistant — Dependencias Python
+# Instalar con: pip install -r requirements.txt
+# ============================================================
+
+# --- Cerebro IA ---
+google-genai>=1.0.0              # Gemini API (SDK oficial actual)
+
+# --- Voz entrada (STT) ---
+openai-whisper>=20231117         # Transcripción local
+sounddevice>=0.4.6               # Captura de audio del micrófono
+numpy>=1.24.0                    # Requerido por Whisper/sounddevice
+
+# --- Voz salida (TTS) ---
+edge-tts>=6.1.9                  # Text-to-speech con voces de Microsoft
+pygame-ce>=2.5.3                 # Reproducción del audio (fork con wheels para Python 3.14+)
+
+# --- Interfaz gráfica ---
+PyQt6>=6.6.0                     # Ventana, orb animado, panel
+
+# --- Google Calendar ---
+google-auth>=2.27.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+google-api-python-client>=2.118.0
+
+# --- Spotify ---
+spotipy>=2.23.0                  # Wrapper oficial de la Spotify Web API
+
+# --- Servidor WebSocket (backend para UI React/Tauri) ---
+fastapi>=0.111.0                 # Framework web + WebSocket
+uvicorn[standard]>=0.29.0        # Servidor ASGI
+
+# --- Utilidades ---
+python-dotenv>=1.0.0             # Carga el archivo .env
+psutil>=5.9.0                    # RAM/CPU stats para el HUD
+# asyncio viene incluido en Python 3.10+ — no instalar

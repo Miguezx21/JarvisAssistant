@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #050A0F;
+  font-family: "Segoe UI", sans-serif;
+  color: #B0E8E8;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Circuit grid background */
+#root::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(0, 229, 204, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 229, 204, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 3px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #00E5CC44; border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: #00E5CC99; }
+
+@layer components {
+  /* Large section header like "SESSION", "PROJECT CORE" */
+  .hud-header {
+    @apply font-hud text-[13px] tracking-[5px] text-white uppercase font-bold;
+  }
+  /* Sub-label like "OBSIDIAN", "CALENDAR" */
+  .hud-sublabel {
+    @apply font-hud text-[9px] tracking-[3px] text-jarvis-dim uppercase;
+  }
+  .hud-panel {
+    @apply bg-black/40 border border-jarvis/15 rounded-sm backdrop-blur-sm;
+  }
+  .hud-divider {
+    @apply w-full h-px bg-jarvis/20 my-2;
+  }
+  .section-title {
+    @apply font-hud text-[10px] tracking-[3px] uppercase text-jarvis-dim;
+  }
+}
